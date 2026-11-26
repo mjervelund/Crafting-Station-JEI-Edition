@@ -6,6 +6,8 @@ license = "${license}"
 modId = "craftingstation"
 version = "${version}"
 displayName = "Crafting Station"
+iconFile="icons/craftingstation.png"
+iconBlur=false
 authors = "${mod_author}"
 description = '''A crafting station block that can access adjacent inventories and integrates with JEI.'''
 
